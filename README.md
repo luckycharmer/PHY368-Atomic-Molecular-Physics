@@ -8,6 +8,8 @@ Course companion for **PHY368: Atomic and Molecular Physics, 3(3,0)**.
 
 ## Interactive learning resources
 
+- [Lecture 10: Zeeman effect and atomic units](lectures/10-normal-zeeman.md) — current lecture, seven student downloads, derivation support and the factor-of-two companion ([resource index](resources/zeeman-atomic-units/README.md)).
+
 - [13 October: Moseley’s law, Einstein coefficients and radiative decay](resources/moseley-einstein-2026-10-13/README.md) — student notes, practice, offline lab, notebook, data and animations.
 
 - [X-ray Spectrum Explorer — download the offline HTML](resources/xray-spectrum/Spectrum_Explorer.html)
@@ -28,7 +30,7 @@ Predict, explore, explain in your own words, and revisit before the next class. 
 [Open Module 1 overview](modules/module-1.md)
 
 ### Later modules
-Lectures 5–32 remain working scaffolds and will be developed sequentially.
+Lecture 10 — [The Zeeman effect and atomic units](lectures/10-normal-zeeman.md) — is developed from the current Drive student pack. Other later lecture pages remain working scaffolds and will be developed sequentially. The delivered-class sequence can differ from the original roadmap.
 
 ## Course navigation
 - [32-lecture roadmap](course-roadmap.md)
