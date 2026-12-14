@@ -8,6 +8,8 @@ Course companion for **PHY368: Atomic and Molecular Physics, 3(3,0)**.
 
 ## Interactive learning resources
 
+- [Lecture 17: From atoms to molecules](lectures/17-from-atoms-to-molecules.md) — Born–Oppenheimer separation, LCAO, and the H₂⁺ student materials.
+
 - [Lecture 10: Zeeman effect and atomic units](lectures/10-normal-zeeman.md) — current lecture, seven student downloads, derivation support and the factor-of-two companion ([resource index](resources/zeeman-atomic-units/README.md)).
 
 - [13 October: Moseley’s law, Einstein coefficients and radiative decay](resources/moseley-einstein-2026-10-13/README.md) — student notes, practice, offline lab, notebook, data and animations.
@@ -30,7 +32,7 @@ Predict, explore, explain in your own words, and revisit before the next class. 
 [Open Module 1 overview](modules/module-1.md)
 
 ### Later modules
-Lecture 10 — [The Zeeman effect and atomic units](lectures/10-normal-zeeman.md) — is developed from the current Drive student pack. Other later lecture pages remain working scaffolds and will be developed sequentially. The delivered-class sequence can differ from the original roadmap.
+[Lecture 10](lectures/10-normal-zeeman.md) and [Lecture 17](lectures/17-from-atoms-to-molecules.md) have developed student materials. Other later lecture pages remain working scaffolds and will be developed sequentially. The delivered-class sequence can differ from the original roadmap.
 
 ## Course navigation
 - [32-lecture roadmap](course-roadmap.md)
