@@ -1,0 +1,58 @@
+site_name: PHY368 — Atomic and Molecular Physics
+site_url: https://luckycharmer.github.io/PHY368-Atomic-Molecular-Physics/
+repo_url: https://github.com/luckycharmer/PHY368-Atomic-Molecular-Physics
+repo_name: luckycharmer/PHY368-Atomic-Molecular-Physics
+
+# The workflow stages tracked course content here without changing its layout.
+docs_dir: !ENV [PHY368_DOCS_DIR, .pages-src]
+
+validation:
+  links:
+    anchors: warn
+
+theme:
+  name: material
+
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - assets/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js
+
+nav:
+  - Course home: README.md
+  - Course roadmap: course-roadmap.md
+  - Books and reading: books-and-reading.md
+  - Modules:
+      - Module 1: modules/module-1.md
+      - Recovery problems: problems/module-1-recovery-set.md
+      - Formative quiz: assessments/module-1-quiz.md
+  - Lectures:
+      - 01 — Atomic spectra: lectures/01-atomic-spectra.md
+      - 02 — Bohr model: lectures/02-bohr-model.md
+      - 03 — Moseley’s law: lectures/03-moseleys-law.md
+      - 04 — Einstein coefficients: lectures/04-einstein-coefficients.md
+      - 05 — Atomic units and hydrogen: lectures/05-atomic-units-hydrogen.md
+      - 06 — Hydrogen eigenstates: lectures/06-hydrogen-eigenstates.md
+      - 07 — Dipole transitions: lectures/07-dipole-transitions.md
+      - 08 — Selection rules: lectures/08-selection-rules.md
+      - 09 — Angular momentum and spin: lectures/09-angular-momentum-spin.md
+      - 10 — Zeeman effect and atomic units: lectures/10-normal-zeeman.md
+      - 11 — Anomalous Zeeman effect: lectures/11-anomalous-zeeman.md
+      - 12 — Spin–orbit interaction: lectures/12-spin-orbit.md
+      - 13 — Fine structure: lectures/13-fine-structure.md
+      - 14 — Lamb shift: lectures/14-lamb-shift.md
+      - 15 — Helium Hamiltonian: lectures/15-helium-hamiltonian.md
+      - 16 — Exchange symmetry and Pauli principle: lectures/16-exchange-pauli.md
+      - 17 — From atoms to molecules: lectures/17-from-atoms-to-molecules.md
+  - Topics:
+      - Hydrogen spectrum: topics/hydrogen-spectrum.md
+      - Characteristic X-rays and Moseley’s law: topics/xray-moseley.md
+      - Radiative transitions: topics/radiative-transitions.md
+  - Resources:
+      - Constants and formulae: resources/constants-and-formulae.md
+      - X-ray Spectrum Explorer: resources/xray-spectrum/README.md
+      - Moseley and Einstein lab: resources/moseley-einstein-2026-10-13/README.md
+      - Zeeman student pack: resources/zeeman-atomic-units/README.md

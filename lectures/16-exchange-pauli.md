@@ -19,4 +19,4 @@ Foot
 - 10–15 min active problem or spectrum interpretation
 - 5 min exit check
 
-[Previous](./15-helium-hamiltonian.md) · [Next](./17-helium-spectrum.md)
+[Previous](./15-helium-hamiltonian.md) · [Next delivered lecture](./17-from-atoms-to-molecules.md)
